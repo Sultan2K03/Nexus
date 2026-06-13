@@ -1,0 +1,5 @@
+# Reference backend — keep out of the Lovable app build
+node_modules
+.env
+*.log
+dist
